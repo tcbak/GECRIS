@@ -22,8 +22,8 @@ export const project = {
   call: 'ERASMUS-EDU-2026-CBHE',
   topic: 'ERASMUS-EDU-2026-CBHE-REGION-5a',
   // Fill in once confirmed, using ISO dates (YYYY-MM-DD). Leave null to show "To be confirmed".
-  startDate: null as string | null,
-  endDate: null as string | null,
+  startDate: "2026-11-01",
+  endDate: "2029-10-30",
   durationMonths: 36,
 
   description:
@@ -127,8 +127,8 @@ export const project = {
   },
 
   contact: {
-    email: 'info@gecris-project.example',
-    phone: '',
+    email: 'inquiries@nsbm.ac.lk',
+    phone: '+94 11 544 5000',
   },
 
   feedback: {
@@ -149,8 +149,6 @@ export const funding = {
   verified: true,
   acknowledgement:
     'Co-funded by the European Union under the Erasmus+ Programme, Capacity Building in Higher Education (CBHE), Project No. 101325094.',
-  disclaimer:
-    'Funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or European Education and Culture Executive Agency (EACEA). Neither the European Union nor the granting authority can be held responsible for them.',
   emblem: 'logos/eu-emblem-placeholder.jpeg',
   emblemAlt: 'Co-funded by the European Union',
 };

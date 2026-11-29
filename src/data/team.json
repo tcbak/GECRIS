@@ -10,6 +10,22 @@
     },
     {
       "id": "t2",
+      "name": "Prof. Chaminda Rathnayaka",
+      "role": "Coordinator Contact",
+      "institution": "National School of Business Management Ltd (NSBM Green University)",
+      "photo": "/images/team/chamindar.jpg",
+      "bio": ""
+    },
+    {
+      "id": "t2",
+      "name": "Kailashini Thiranagama",
+      "role": "Coordinator Contact",
+      "institution": "National School of Business Management Ltd (NSBM Green University)",
+      "photo": "/images/team/kailashini.webp",
+      "bio": ""
+    },
+    {
+      "id": "t2",
       "name": "Thilini Bakmeedeniya",
       "role": "Coordinator Contact",
       "institution": "National School of Business Management Ltd (NSBM Green University)",
@@ -37,7 +53,7 @@
       "name": "Dr. Prasanna Sumathipala",
       "role": "Participant Contact",
       "institution": "Sri Lanka Institute of Information Technology",
-      "photo": "/images/team/",
+      "photo": "/images/team/prasanna.webp",
       "bio": ""
     },
     {
@@ -45,7 +61,7 @@
       "name": "Dr. Kalpani Manathunga",
       "role": "Team Member",
       "institution": "Sri Lanka Institute of Information Technology",
-      "photo": "/images/team/",
+      "photo": "/images/team/kalpani.jpg",
       "bio": ""
     },
     {
@@ -53,7 +69,7 @@
       "name": "Prof. Dasuni Nawinna",
       "role": "Team Member",
       "institution": "Sri Lanka Institute of Information Technology",
-      "photo": "/images/team/",
+      "photo": "/images/team/dasuni.webp",
       "bio": ""
     },
     {
@@ -61,7 +77,7 @@
       "name": "Prof. Amalka Pinidiyarachchi",
       "role": "Participant Contact",
       "institution": "University of Peradeniya",
-      "photo": "/images/team/",
+      "photo": "/images/team/amalka.webp",
       "bio": ""
     },
     {
@@ -69,7 +85,7 @@
       "name": "Dr. Sampath Deegalla",
       "role": "Participant Contact",
       "institution": "University of Peradeniya",
-      "photo": "/images/team/",
+      "photo": "/images/team/sampath.webp",
       "bio": ""
     },
     {
@@ -77,7 +93,7 @@
       "name": "Prof. Damayanthi Herath",
       "role": "Participant Contact",
       "institution": "University of Peradeniya",
-      "photo": "/images/team/",
+      "photo": "/images/team/damayanthi.jpg",
       "bio": ""
     },
     {
@@ -85,7 +101,7 @@
       "name": "Dr. Rasika Dayarathna",
       "role": "Participant Contact",
       "institution": "University of Colombo",
-      "photo": "/images/team/",
+      "photo": "/images/team/rasika.jpg",
       "bio": ""
     },
     {
@@ -93,23 +109,47 @@
       "name": "Dr. Mohommad Aadil",
       "role": "Participant Contact",
       "institution": "VILLA EDUCATIONAL SERVICES PVT LTD",
-      "photo": "/images/team/",
+      "photo": "/images/team/adil.jpg",
       "bio": ""
     },
     {
       "id": "t13",
       "name": "Dr.Margret Vijay",
-      "role": "",
+      "role": "Team Member",
       "institution": "VILLA EDUCATIONAL SERVICES PVT LTD",
-      "photo": "/images/team/",
+      "photo": "/images/team/vijay.jpg",
       "bio": ""
     },
     {
       "id": "t14",
       "name": "Dr.Fazeela Ibrahim",
-      "role": "",
+      "role": "Team Member",
       "institution": "VILLA EDUCATIONAL SERVICES PVT LTD",
-      "photo": "/images/team/",
+      "photo": "/images/team/fazila.webp",
+      "bio": ""
+    },
+    {
+      "id": "t14",
+      "name": "Dr.Vivian Harberts",
+      "role": "Participant Contact",
+      "institution": "University of Bremen",
+      "photo": "/images/team/vivian.webp",
+      "bio": ""
+    },
+    {
+      "id": "t14",
+      "name": "Prof.Nataša Papić-Blagojević",
+      "role": "Participant Contact",
+      "institution": "VISOKA POSLOVNA SKOLA STRUKOVNIH STUDIJA U NOVOM SADU",
+      "photo": "/images/team/natasha.jpg",
+      "bio": ""
+    },
+    {
+      "id": "t14",
+      "name": "Dr.Gembo Tshering",
+      "role": "Participant Contact",
+      "institution": "ROYAL UNIVERSITY OF BHUTAN",
+      "photo": "/images/team/gembo.webp",
       "bio": ""
     }
   ]
