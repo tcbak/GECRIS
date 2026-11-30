@@ -6,6 +6,7 @@ import { project } from '../data/project';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { groupBy, sortedPartners } from '../lib/data';
 import { team } from '../lib/data';
+import { url } from '../lib/utils';
 
 /**
  * Grouping mode: 'region' (EU Member State / Partner Country), 'country', 'role' or 'none'.
@@ -75,7 +76,7 @@ const countries = new Set(sortedPartners.map((p) => p.country).filter((c) => !c.
     {team.map((member) => (
       <li class="flex items-start gap-4">
         <img
-          src={member.photo}
+          src={url(member.photo)}
           alt={member.name}
           class="max-h-24 w-auto object-contain rounded-full"
         />
